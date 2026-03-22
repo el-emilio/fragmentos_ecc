@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">fragmentos_ecc</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="ubicacion">Ubicación</string>
+
+    <string name="primer_n"></string>
+    <string name="operacion"></string>
+
+    <string name="segundo_n"></string>
+    <string name="igual">=</string>
+
+    <string name="resultado"></string>
+
+    <string name="btm1">1</string>
+    <string name="btm2">2</string>
+    <string name="btm3">3</string>
+    <string name="btm4">4</string>
+    <string name="btm5">5</string>
+    <string name="btm6">6</string>
+    <string name="btm7">7</string>
+    <string name="btm8">8</string>
+    <string name="btm9">9</string>
+    <string name="btm0">0</string>
+
+    <string name="btmsum">+</string>
+    <string name="btmmult">x</string>
+    <string name="btmrest">-</string>
+    <string name="btmdiv">/</string>
+    <string name="btmigual">=</string>
+
+    <string name="btmborr">AC</string>
+
+
+    <string name="resultadoimc"></string>
+
+</resources>
